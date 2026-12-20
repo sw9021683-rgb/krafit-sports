@@ -28,3 +28,6 @@ There is no backend or email address configured. The enquiry form validates requ
 
 ## Images
 The design uses distinct Unsplash-hosted image URLs as visual placeholders/inspiration. Replace them with Krafit Sports' own approved product and lifestyle photography before launch. External image availability and licensing should be checked for the intended commercial use.
+
+## Automated GitHub Pages deployment
+The `.github/workflows/deploy.yml` workflow builds the Vite app and deploys `dist/` to GitHub Pages whenever you push to `main`. In Settings → Pages, set Source to **GitHub Actions**.
